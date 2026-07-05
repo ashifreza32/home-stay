@@ -1,0 +1,14 @@
+/* Gallery / Carousel styles */
+.carousel-container { position: relative; }
+.slides { will-change: transform; }
+.slide { flex: 0 0 100%; }
+.carousel-btn { position: absolute; top: 50%; transform: translateY(-50%); z-index: 30; background: rgba(0,0,0,0.55); color: white; border: none; width: 56px; height: 56px; border-radius: 9999px; display: flex; align-items: center; justify-content: center; font-size: 28px; cursor: pointer; box-shadow: 0 6px 20px rgba(0,0,0,0.5); transition: transform 150ms ease, background 150ms ease; }
+.carousel-btn.left { left: 18px; }
+.carousel-btn.right { right: 18px; }
+.carousel-btn:hover { transform: translateY(-50%) scale(1.06); background: rgba(0,0,0,0.65); }
+
+/* Improve landing hero readability on small screens */
+header h2 { text-wrap: balance; }
+
+/* Small utility for gallery wrapper */
+.gallery-wrapper img { display: block; }
